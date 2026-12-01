@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.0.6](https://github.com/heroku/heroku-slugs/compare/heroku-slugs-v3.0.5...heroku-slugs-v3.0.6) (2026-12-01)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#176](https://github.com/heroku/heroku-slugs/issues/176)) ([79d6054](https://github.com/heroku/heroku-slugs/commit/79d6054d66dbb30df9e7f3d49cbfc42f8c41ea8e))
+* bump ws from 8.21.0 to 8.23.1 ([#175](https://github.com/heroku/heroku-slugs/issues/175)) ([05e4319](https://github.com/heroku/heroku-slugs/commit/05e4319424a8fe96dd2baa10d52d3e0ed8fcf6f2))
+
 ## [3.0.5](https://github.com/heroku/heroku-slugs/compare/heroku-slugs-v3.0.4...heroku-slugs-v3.0.5) (2026-11-20)
 
 
