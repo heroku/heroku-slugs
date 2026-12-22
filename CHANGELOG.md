@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.7](https://github.com/heroku/heroku-slugs/compare/heroku-slugs-v3.0.6...heroku-slugs-v3.0.7) (2026-12-22)
+
+
+### Dependencies
+
+* bump semver ([#181](https://github.com/heroku/heroku-slugs/issues/181)) ([dcf9af6](https://github.com/heroku/heroku-slugs/commit/dcf9af6d704ddce9e46624958ade1ac2ab7f19b2))
+
 ## [3.0.6](https://github.com/heroku/heroku-slugs/compare/heroku-slugs-v3.0.5...heroku-slugs-v3.0.6) (2026-12-10)
 
 
